@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — Caju Finance</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="logo">Caju Finance</div>
+    <h2>Entrar na sua conta</h2>
+    <p>Bem-vindo de volta 👋</p>
+
+    <form id="formLogin">
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="senha" type="password" placeholder="Senha" required>
+        <button type="submit">Entrar</button>
+    </form>
+
+    <div class="footer-text">
+        Ainda não tem conta?
+        <a href="cadastro.html">Criar conta</a>
+    </div>
+</div>
+
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/login.js"></script>
+
+</body>
+</html>

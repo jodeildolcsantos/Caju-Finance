@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro — Caju Finance</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="logo">Caju Finance</div>
+    <h2>Criar sua conta</h2>
+    <p>Leva menos de 1 minuto 🚀</p>
+
+    <form id="formCadastro">
+        <input id="nome" type="text" placeholder="Nome completo" required>
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="senha" type="password" placeholder="Senha" required>
+        <input id="confirmarSenha" type="password" placeholder="Confirmar senha" required>
+
+        <button type="submit">Criar Conta</button>
+    </form>
+
+    <div class="footer-text">
+        Já tem conta?
+        <a href="login.html">Entrar</a>
+    </div>
+</div>
+
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/cadastro.js"></script>
+
+</body>
+</html>
